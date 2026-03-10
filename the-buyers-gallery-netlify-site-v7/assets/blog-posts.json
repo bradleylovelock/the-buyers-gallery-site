@@ -1,0 +1,18 @@
+{
+  "posts": [
+    {
+      "title": "How to get the best price when selling your car",
+      "date": "2026-03-01",
+      "image": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=80",
+      "excerpt": "A simple guide to preparing your car, showing its best points and giving a buyer the information needed for a strong valuation.",
+      "content": "Photos, service history, key count and a clear description of condition all help a buyer work to the strongest figure possible. Because The Buyers Gallery is backed by retail sales knowledge, desirable specification and presentation can matter."
+    },
+    {
+      "title": "Why retail buyers can sometimes beat trade-only valuations",
+      "date": "2026-02-20",
+      "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80",
+      "excerpt": "Not every car buying service works the same way. Here is why a business with retail outlets may be able to look at values differently.",
+      "content": "A trade-only buyer may only be looking at an auction or wholesale exit. A retail business can often assess what a suitable vehicle could achieve at retail and work backwards, which can support a stronger offer on the right stock."
+    }
+  ]
+}
